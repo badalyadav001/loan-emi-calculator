@@ -36,7 +36,9 @@ For zero interest rates, EMI = Principal / Number of installments.
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+```
+git remote add origin https://github.com/badalyadav001/loan-emi-calculator.git
+```
 ```
 
 Navigate to the project directory:
