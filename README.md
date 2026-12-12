@@ -37,7 +37,7 @@ Clone the repository:
 
 ```bash
 ```
-git remote add origin https://github.com/badalyadav001/loan-emi-calculator.git
+git clone git remote add origin https://github.com/badalyadav001/loan-emi-calculator.git
 ```
 ```
 
