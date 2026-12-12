@@ -1,16 +1,82 @@
-# React + Vite
+# LoanWise – Loan EMI Calculator
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A simple and responsive Loan EMI Calculator built using React.js and Vite. It helps users calculate their monthly loan installments, total interest payable, and total repayment amount.
 
-Currently, two official plugins are available:
+# Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Calculate monthly loan EMI.
+- Accept loan amount, annual interest rate, and loan tenure.
+- Display total interest and total payment.
+- Input validation for empty and invalid values.
+- Handles zero-interest loans.
+- Responsive design for mobile and desktop.
+- Indian Rupee currency formatting.
 
-## React Compiler
+# Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript (ES6+)
+- Vite
+- CSS3
+- React Hooks (useState)
 
-## Expanding the Oxlint configuration
+# EMI Formula
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+EMI = P × R × (1 + R)^N / ((1 + R)^N - 1)
+
+Where:
+- P = Principal loan amount
+- R = Monthly interest rate
+- N = Total number of monthly installments
+
+For zero interest rates, EMI = Principal / Number of installments.
+
+# Getting Started
+
+Clone the repository:
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+Navigate to the project directory:
+
+```bash
+cd loan-emi-calculator
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL provided by Vite in your browser.
+
+# Project Structure
+
+loan-emi-calculator/
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+
+
+# Author
+
+Badal Yadav
+
+GitHub: https://github.com/badalyadav001
+
+Portfolio: https://badal-portfolio-7hwd.vercel.app/
